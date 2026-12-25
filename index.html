@@ -1,51 +1,83 @@
 <!DOCTYPE html>
 <html lang="bs">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JU OŠ "Velešićki heroji"</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JU OŠ Velešićki heroji</title>
 <style>
-body{font-family:system-ui,sans-serif;margin:0;background:#f8f4ff;color:#1a1a2e}
-header{background:#7B2CBF;color:white;padding:1rem;position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-nav a{color:white;margin:0 .5rem;text-decoration:none;font-weight:600}
-.hero{background:linear-gradient(rgba(123,44,191,.65),rgba(123,44,191,.65));color:white;padding:8rem 2rem;text-align:center;min-height:70vh;display:flex;flex-direction:column;justify-content:center}
-section{padding:3rem 1rem;max-width:1100px;margin:auto}
-.card{background:rgba(255,255,255,.85);border-radius:16px;padding:1.2rem;margin:1rem 0;box-shadow:0 8px 32px rgba(123,44,191,.12);backdrop-filter:blur(10px)}
-a.btn{background:#7B2CBF;color:white;padding:.7rem 1.4rem;border-radius:999px;text-decoration:none;display:inline-block;font-weight:700}
-footer{background:#5a189a;color:white;padding:2rem;text-align:center}
+:root { --purple: #7B2CBF; --purple-dark: #5A189A; --purple-light: #E0AAFF; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: 'Segoe UI', system-ui, sans-serif; color:#1e1e1e; }
+.top-bar { background:var(--purple); color:#fff; font-size:14px; padding:8px 0; }
+.top-bar .container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:0 20px; }
+.top-bar a { color:#fff; text-decoration:none; margin-right:18px; }
+.header { background:#fff; box-shadow:0 2px 10px rgba(0,0,0,.08); position:sticky; top:0; z-index:100; }
+.header .container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:15px 20px; }
+.logo { font-size:22px; font-weight:700; color:var(--purple); }
+nav a { margin-left:24px; text-decoration:none; color:#333; font-weight:500; }
+nav a:hover { color:var(--purple); }
+.hero { background: linear-gradient(135deg, #f8f4ff 0%, #fff 100%); padding:80px 20px; }
+.hero .container { max-width:1200px; margin:0 auto; display:flex; align-items:center; gap:60px; }
+.hero-text h1 { font-size:48px; color:var(--purple-dark); margin-bottom:12px; }
+.hero-text p { font-size:20px; color:#555; margin-bottom:28px; }
+.btn { background:var(--purple); color:#fff; padding:14px 32px; border-radius:8px; text-decoration:none; font-weight:600; display:inline-block; }
+.hero-image img { width:100%; border-radius:40% 60% 50% 50% / 40% 50% 60% 50%; object-fit:cover; height:420px; }
+.section { padding:70px 20px; }
+.section h2 { text-align:center; font-size:36px; color:var(--purple-dark); margin-bottom:40px; }
+.cards { max-width:1200px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:28px; }
+.card { background:#fff; border-radius:16px; box-shadow:0 8px 30px rgba(123,44,191,.1); overflow:hidden; transition:.3s; }
+.card:hover { transform:translateY(-6px); }
+.card-body { padding:22px; }
+.card h3 { color:var(--purple); margin-bottom:10px; }
+.footer { background:var(--purple-dark); color:#fff; padding:40px 20px; text-align:center; }
 </style>
 </head>
 <body>
-<header>
-<strong>JU OŠ „Velešićki heroji“</strong>
-<nav>
-<a href="index.html">Početna</a>
-<a href="o-skoli.html">O školi</a>
-<a href="novosti.html">Novosti</a>
-<a href="dokumenti.html">Dokumenti</a>
-<a href="uposlenici.html">Uposlenici</a>
-<a href="kontakt.html">Kontakt</a>
-</nav>
-</header>
-<div class="hero">
-<h1>JU OŠ „Velešićki heroji“</h1>
-<p style="font-size:1.4rem">Učenicima stvaramo prilike.</p>
-<a class="btn" href="o-skoli.html">Saznaj više o školi</a>
+<div class="top-bar">
+  <div class="container">
+    <div>
+      <a href="tel:+38733214584">+387 33 214 584</a>
+      <a href="mailto:osvh@osvh.edu.ba">osvh@osvh.edu.ba</a>
+      <span>Velešići 2, Sarajevo</span>
+    </div>
+    <div>Facebook | Instagram</div>
+  </div>
 </div>
-<section>
-<h2>Poziv za upis</h2>
-<div class="card"><strong>POZIV ZA UPIS DJECE U PRVI RAZRED OSNOVNE ŠKOLE ZA ŠKOLSKU 2026/2027. GODINU (august)</strong><br>Tekst konkursa dostupan u dokumentima.</div>
-<h2>Novosti</h2>
-<div class="card">DAN DRŽAVNOSTI BOSNE I HERCEGOVINE – Sarajevo, 21. 11. 2025.</div>
-<div class="card">OKTOBARSKI MJESEC KNJIGE I MEĐUNARODNI DAN ŠKOLSKIH BIBLIOTEKA – 16. i 17. 10. 2025.</div>
-<div class="card">IZLET IV-1 I IV-2 ODJELJENJA – 16. 10. 2025.</div>
-<h2>O školi</h2>
-<div class="card">Osnovna škola „Velešićki heroji“ sagrađena je 1998. godine. Radovi na izgradnji započeli su 24.8.1996. godine. Osnivač škole je Općina Novo Sarajevo. Škola je započela svoju odgojno-obrazovnu misiju 1.9.1998. godine.</div>
+<header class="header">
+  <div class="container">
+    <div class="logo">OŠ Velešićki heroji</div>
+    <nav>
+      <a href="index.html">Početna</a>
+      <a href="o-skoli.html">O školi</a>
+      <a href="novosti.html">Novosti</a>
+      <a href="dokumenti.html">Dokumenti</a>
+      <a href="uposlenici.html">Uposlenici</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+  </div>
+</header>
+<section class="hero" id="pocetna">
+  <div class="container">
+    <div class="hero-text">
+      <h1>JU OŠ „Velešićki heroji“</h1>
+      <p>Učenicima stvaramo prilike.</p>
+      <a href="#o-skoli" class="btn">Saznaj više</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://www.osvh.edu.ba/wp-content/uploads/2023/09/skola.jpg" alt="Škola">
+    </div>
+  </div>
 </section>
-<footer>
-Velešići 2, Sarajevo<br>
-Telefon: +387 33 214 584<br>
-E-mail: osvh@osvh.edu.ba
+<section class="section" id="novosti">
+  <h2>Novosti</h2>
+  <div class="cards">
+    <div class="card"><div class="card-body"><h3>eTwinning projekat</h3><p>11.01.2026.</p></div></div>
+    <div class="card"><div class="card-body"><h3>Dan državnosti</h3><p>21.11.2025.</p></div></div>
+    <div class="card"><div class="card-body"><h3>Mjesec knjige</h3><p>16-17.10.2025.</p></div></div>
+  </div>
+</section>
+<footer class="footer">
+  <p>JU OŠ Velešićki heroji • Velešići 2, Sarajevo • +387 33 214 584</p>
 </footer>
 </body>
 </html>
